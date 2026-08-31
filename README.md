@@ -1,37 +1,47 @@
-## Hi there 👋
-> I'm Velitchko, a researcher and developer passionate about **visual analytics**, **dynamic networks**, and **interactive data visualization**.   
-> I enjoy building tools that make complex data more intuitive — from web-based visualizations to backend analytics pipelines.  
+# It seems like you have found me!
 
-## 🚀 Tech Stack
+Hi, I’m velitchko.
 
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+I work across visualization, HCI, and research software. Most of my work begins with a fairly ordinary problem: there is too much information, too little context, and a system that makes it difficult to see what is actually going on.
 
-### 🧩 Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white)
+I build interactive systems for working through that problem, especially around networks, temporal data, and complex analytical workflows. 
 
-### 🗄️ Databases & APIs
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+Lately, I have also been investigating what changes when AI agents participate in those workflows: what they can inspect, what they can change, and how those actions remain visible, questionable, and under human control.
 
-### 🧰 Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+I like working at the point where an idea has to become a real thing: a prototype, a publication, a data pipeline, a report, or a workflow someone else can actually use and adapt.
 
----
+## Skills and research software
 
-### 🌐 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/velitchko-filipov/)
+I use code as a research medium and here's some of the tools and languages I use:
 
-[![Website](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://velitchko.github.io)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+These help me answer questions such as: how do people explore, question, compare, and make decisions with complex information? what should remain visible when smart systems start taking part in that work?
+
+## Current directions
+
+- Visual analytics for dynamic and temporal networks
+- Human–AI collaboration in shared analytical workspaces
+- Research software, reproducible workflows, and interactive data exploration
+- Digital-footprint auditing and public-interest investigative tools
+
+## Things I am part of
+
+- [VisGames](https://visgames.netlify.app/) — a workshop on visualization play, games, and activities; a space for taking interaction, playfulness, and the making of visualizations seriously.
+- [RefHub](https://refhub.io/) — reference management and research workflows built around collections, citation networks, and the less glamorous work of keeping scholarship usable.
+- [AustroVis](https://austrovis.github.io/) — the Austrian visualization community: a home for connecting researchers, students, and practitioners across the field.
+
+
+## Places I work from
+
+- [Personal website](https://velitchko.github.io/) — research, publications, writing, and projects
+- [commrelayunit](https://github.com/commrelayunit) — agent-supported tools, local-first infrastructure, and investigative workflows
+- [LinkedIn](https://www.linkedin.com/in/velitchko-filipov/)
 

@@ -12,7 +12,7 @@ I like working at the point where an idea has to become a real thing: a prototyp
 
 ## Skills and research software
 
-I use code as a research medium and here's some of the tools and languages I use:
+I use code as a research medium and here's some of the tools and languages:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)

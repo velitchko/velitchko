@@ -35,13 +35,15 @@ These help me answer questions such as: how do people explore, question, compare
 ## Things I am part of
 
 - [VisGames](https://visgames.netlify.app/) — a workshop on visualization play, games, and activities; a space for taking interaction, playfulness, and the making of visualizations seriously.
-- [RefHub](https://refhub.io/) — reference management and research workflows built around collections, citation networks, and the less glamorous work of keeping scholarship usable.
+- [refhub.io](https://refhub.io/) — reference management and research workflows built around collections, citation networks, and the less glamorous work of keeping scholarship usable.
 - [AustroVis](https://austrovis.github.io/) — the Austrian visualization community: a home for connecting researchers, students, and practitioners across the field.
-
+- [EuroVis](https://github.com/EuroVisConf/) - the Eurographics Conference on Visualization.
 
 ## Places I work from
 
 - [Personal website](https://velitchko.github.io/) — research, publications, writing, and projects
+- [LinkedIn](https://www.linkedin.com/in/velitchko-filipov/) - linkedin 
+- [BlueSky]([https://](https://bsky.app/profile/velitchko.bsky.social)) - random fleeting thoughts
 - [commrelayunit](https://github.com/commrelayunit) — agent-supported tools, local-first infrastructure, and investigative workflows
-- [LinkedIn](https://www.linkedin.com/in/velitchko-filipov/)
+
 

@@ -43,7 +43,7 @@ These help me answer questions such as: how do people explore, question, compare
 
 - [Personal website](https://velitchko.github.io/) — research, publications, writing, and projects
 - [LinkedIn](https://www.linkedin.com/in/velitchko-filipov/) - linkedin 
-- [BlueSky]([https://](https://bsky.app/profile/velitchko.bsky.social)) - random fleeting thoughts
+- [BlueSky](https://bsky.app/profile/velitchko.bsky.social) - random fleeting thoughts
 - [commrelayunit](https://github.com/commrelayunit) — agent-supported tools, local-first infrastructure, and investigative workflows
 
 
